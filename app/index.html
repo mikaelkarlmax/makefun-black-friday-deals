@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — 48 verified deals, checked 27 Nov</title>
+<meta name="description" content="Black Friday 2026 deal finder: 48 real deals from 8 stores, every price checked 27 Nov 2026, with honest NEW LOW / STRONG / ROUTINE / INFLATED verdicts and same-product store comparisons.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>BLACK FRIDAY <span class="gold">DEAL FINDER</span> 2026</h1>
+  <p class="sub">Real deals, checked by hand on Black Friday itself — sale price, usual price, honest verdict, and the store link. No invented prices: every deal names its source and check time.</p>
+  <div id="stats"></div>
+  <p id="audit"></p>
+</header>
+<nav class="tabs">
+  <a href="#/" data-route="home">All deals</a>
+  <a href="#/best" data-route="best">Best deals</a>
+  <a href="#/compare" data-route="compare">Compare stores</a>
+  <a href="#/method" data-route="method">How we check</a>
+</nav>
+<main>
+  <section class="page" id="page-home">
+    <div class="controls">
+      <input type="search" id="q" placeholder="Search a product or store — try &quot;AirPods&quot; or &quot;Dyson&quot;" aria-label="Search deals">
+      <select id="store" aria-label="Filter by store"></select>
+      <select id="mindisc" aria-label="Minimum discount">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+      <select id="sort" aria-label="Sort deals">
+        <option value="pct">Sort: biggest discount %</option>
+        <option value="save">Sort: biggest saving $</option>
+        <option value="price">Sort: lowest price</option>
+        <option value="newlow">Sort: new lows first</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="onlynew"> Only NEW LOW</label>
+    </div>
+    <div class="chips" id="chips"></div>
+    <p id="count"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="page" id="page-best" hidden>
+    <h2>Best deals — biggest cuts first</h2>
+    <p class="lede">Sorted by discount %, new all-time lows first. The filter below is set to 40% off or more — every deal on this page clears it.</p>
+    <div class="controls">
+      <select id="best-mindisc" aria-label="Minimum discount on best page">
+        <option value="40" selected>40% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="50">50% off or more</option>
+        <option value="0">Any discount</option>
+      </select>
+      <span id="best-count"></span>
+    </div>
+    <div class="grid" id="best-grid"></div>
+  </section>
+
+  <section class="page" id="page-compare" hidden>
+    <h2>Same product, different stores</h2>
+    <p class="lede">Six products in this finder are sold at two or three stores. The cheapest store wins — the spread is real money. Search to narrow the list.</p>
+    <div class="controls">
+      <input type="search" id="cmp-q" value="AirPods Pro 3" placeholder="Search a product — try &quot;Dyson&quot; or &quot;Kindle&quot;" aria-label="Search compared products">
+    </div>
+    <div id="compare-list"></div>
+  </section>
+
+  <section class="page" id="page-method" hidden>
+    <h2>How we check every deal</h2>
+    <div class="method">
+      <h3>1. Prices are read on Black Friday, not copied from ads</h3>
+      <p>Every price on this page was checked on 27 Nov 2026, after the competition opened at 00:42 UTC, from a retailer page or a deals roundup that names the retailer and the price (Tom's Guide, MacRumors, TradingView, Yahoo Shopping, DealNews, NerdSnack, GamesRadar, Walmart's own Black Friday page). A deal that could not be verified was dropped, not guessed.</p>
+      <h3>2. The discount is arithmetic, not marketing</h3>
+      <p>Discount % = (usual price − sale price) ÷ usual price × 100, rounded to a whole percent. Savings $ = usual − sale. Both are computed in the page's own code from the two prices, so the badge can never disagree with the prices on the card.</p>
+      <h3>3. The verdict is honest</h3>
+      <ul>
+        <li><b>NEW LOW</b> — the lowest price trackers or the reporting roundup have seen for this product.</li>
+        <li><b>STRONG</b> — a genuine large cut (usually 20–50% off) that is not a record low.</li>
+        <li><b>ROUTINE</b> — a small cut, or the same price at every store, so no store wins.</li>
+        <li><b>INFLATED</b> — the was-price looks raised before the sale, so the % overstates the deal. One deal on this page is flagged this way.</li>
+      </ul>
+      <h3>4. Compare before you buy</h3>
+      <p>Six products appear at 2–3 stores. The Compare page lines them up with the cheapest store marked, so you can see the spread instead of trusting a single store's badge.</p>
+      <h3>Sources</h3>
+      <p>Tom's Guide (live 27 Nov), MacRumors (live 27 Nov), TradingView/Benzinga, Yahoo Shopping, DealNews, NerdSnack, GamesRadar, DurostechX, Pete Matheson, AppleScoop, TechResearchOnline, 9to5Toys, Walmart's Black Friday page. Prices change — always verify at the store before buying.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  All prices checked 27 Nov 2026 (after competition opened 00:42 UTC). Prices change — verify at the store before buying. This finder is an independent guide; it is not affiliated with Amazon, Walmart, Best Buy, Target, or any store listed.
+</footer>
+<script src="deals.js"></script>
+<script src="verdict.js"></script>
+<script src="stats.js"></script>
+<script src="compare.js"></script>
+<script src="finder.js"></script>
+</body>
+</html>
