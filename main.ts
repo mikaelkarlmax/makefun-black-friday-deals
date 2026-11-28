@@ -22,8 +22,8 @@ function copyTree(src, dst) {
   }
 }
 
-if (existsSync(outDir)) rmSync(outDir, { recursive: true, force: true });
 mkdirSync(outDir, { recursive: true });
+for (const name of readdirSync(outDir)) rmSync(join(outDir, name), { recursive: true, force: true });
 copyTree(join(root, "app"), join(outDir, "app"));
 copyTree(join(root, "screenshots"), join(outDir, "screenshots"));
 
